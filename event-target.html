@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Target</title>
+</head>
+<body>
+    <input type="text" name="username" id="clickMe" value="Click Me" >
+    <button id="button" name="button" style="background-color: red;">Pending</button>
+    <script>
+        const button = document.querySelector("#clickMe");
+        button.addEventListener("click", () => {
+            button.setAttribute("value", "You Already Click Me");
+            button.setAttribute("style", "background-color: green")
+        })
+
+        const button2 = document.querySelector("#button");
+        button2.addEventListener("click", function(){
+            button2.innerHTML = "Approved";
+            button2.setAttribute("style","background-color: green;")
+           
+        });
+        // button2.addEventListener("click", function(){
+        //     button2.setAttribute("style","background-color: green;")
+        // })
+    </script>
+</body>
+</html>

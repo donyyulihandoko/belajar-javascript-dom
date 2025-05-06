@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Global</title>
+</head>
+<body>
+    <input type="text" name="username" id="clickMe" value="Click Me" >
+    <script>
+        const button = document.querySelector("#clickMe");
+        button.onclick = () => {
+            button.setAttribute("value", "You Already Click Me");
+            button.setAttribute("style", "background-color: green")};
+    </script>
+</body>
+</html>
